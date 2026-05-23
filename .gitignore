@@ -1,0 +1,12 @@
+﻿node_modules/
+.env
+__pycache__/
+.vs/
+.vscode/
+venv/
+env/
+*.pyc
+*.pyo
+saved_places_db.json
+*.sqlite3
+*.db
